@@ -1,0 +1,184 @@
+{
+  "version": 2,
+  "materials": [
+    {
+      "key": "A2",
+      "diagnosis": "D2",
+      "topic": "T002",
+      "order": 0,
+      "type": "overview",
+      "title": "Lernmaterialien A2",
+      "short": "Zu A2 gibt es 4 Arbeitsblätter und 2 Spiele. Die Spiele enthalten ihre Karten zum Ausschneiden.",
+      "long": "## Worum geht es?\nIhr Kind lernt zu hören, mit welchem Laut ein Wort anfängt: „Maus“ fängt mit „mmm“ an. Das ist der erste Schritt zum Schreiben, denn wer den Anfang hört, kann den ersten Buchstaben aufschreiben. Wir üben immer mit dem Buchstaben zusammen, weil das nachweislich besser wirkt als reines Hören.\n\n## So sprechen Sie richtig vor\n- Sprechen Sie den Laut, nicht den Buchstabennamen: „mmm“, nicht „em“; „sss“, nicht „es“.\n- Lange Laute dürfen Sie dehnen: mmm, nnn, lll, fff, sss, sch.\n- Kurze Laute kann man nicht dehnen: b, d, g, p, t, k. Sprechen Sie sie kurz und ohne „e“: „t“, nicht „te“. Leichter ist es, nur den Wortanfang zu betonen: „T-omate“.\n- Dehnen Sie den Anfang eines Wortes wie ein Gummiband: „Mmmaus“.\n- Lassen Sie Ihr Kind die Wörter immer selbst laut sprechen.\n\n## Beispielgespräch\nSie: „Was ist das?“ – Kind: „Eine Maus.“ – Sie: „Sag es ganz langsam, zieh den Anfang lang.“ – Kind: „Mmmaus.“ – Sie: „Was hörst du zuerst?“ – Kind: „mmm.“ – Sie: „Genau. Welcher Buchstabe ist das?“ – Kind zeigt auf „M m“.\n\n## Typische Fehler und was Sie tun\n- Das Kind …: So reagieren Sie\n- sagt „em“ statt „mmm“: Richtig, der Buchstabe heißt em. Er klingt aber mmm.\n- nennt einen Laut aus der Mitte (bei „Maus“: „sss“): Den gibt es auch im Wort. Hör nur auf den Anfang: Mmm-aus.\n- nennt die ganze Silbe („Ma“): Noch kürzer: nur der allererste Laut. Mmm.\n- verwechselt d/t, b/p, g/k: Normal und kein Grund zur Sorge. Beide Wörter langsam nebeneinander sprechen: „Dose – Tisch“. Hand vor den Mund halten: Bei t, p, k spürt man mehr Luft.\n- rät oder wird unruhig: Pause machen oder ein leichteres Wort wählen. Lieber kurz und gut als lang und mühsam.\nFehler sind Hinweise, keine Misserfolge. Loben Sie das genaue Hinhören, nicht nur das richtige Ergebnis.\n\n## Wie lange und wann zurückgehen?\n- Etwa 10 Minuten, Spiele bis 15 Minuten. Lieber täglich kurz als selten lang.\n- Klappen kurze Laute (t, k, b) noch nicht, üben Sie weiter mit langen Lauten (m, s, l). Auf den Blättern kommen die langen Laute zuerst.\n- Wählt Ihr Kind oft einen Laut aus der Wortmitte, ist das Lernthema A1 hilfreich.\n- Bleibt das Hören auch nach mehreren Wochen sehr schwer, sprechen Sie mit der Lehrkraft.\n\n## Hinweis Aussprache:\nOb man „s“ am Wortanfang summend („Sofa“) oder zischend spricht, ist regional verschieden. Beides ist richtig, beides ist der Buchstabe S s.",
+      "files": {
+        "A": "pdf/D2/A2_alle_materialien.pdf"
+      },
+      "solutionImages": [],
+      "version": 2,
+      "info": "Zu A2 gibt es 4 Arbeitsblätter und 2 Spiele. Die Spiele enthalten ihre Karten zum Ausschneiden.",
+      "file": "pdf/D2/A2_alle_materialien.pdf",
+      "diagnoses": [
+        "D2"
+      ]
+    },
+    {
+      "key": "A2.1",
+      "diagnosis": "D2",
+      "topic": "T002",
+      "order": 1,
+      "type": "sheet",
+      "title": "A2.1 Was passt zusammen?",
+      "short": "Bilder verbinden, die gleich anfangen, und den Anfangsbuchstaben dazuschreiben.",
+      "long": "## Arbeitsauftrag für das Kind\nSprich die Wörter. Zieh den Anfang lang. Verbinde die Bilder, die gleich anfangen. Schreib den Anfangsbuchstaben in das Kästchen.\n\n## Für die Begleitperson\nLassen Sie Ihr Kind jedes Wort laut sprechen. Bei Unsicherheit sprechen Sie beide Wörter langsam hintereinander vor.",
+      "duration": "10 Min.",
+      "minutes": 10,
+      "players": "",
+      "pages": 2,
+      "files": {
+        "A": "pdf/D2/A2_1_was_passt_zusammen.pdf"
+      },
+      "solutionImages": [
+        "loesung/D2/A2_1_1.webp",
+        "loesung/D2/A2_1_2.webp"
+      ],
+      "preview": "vorschau/D2/A2_1_was_passt_zusammen.webp",
+      "version": 2,
+      "info": "Bilder verbinden, die gleich anfangen, und den Anfangsbuchstaben dazuschreiben.",
+      "file": "pdf/D2/A2_1_was_passt_zusammen.pdf",
+      "diagnoses": [
+        "D2"
+      ]
+    },
+    {
+      "key": "A2.2",
+      "diagnosis": "D2",
+      "topic": "T002",
+      "order": 2,
+      "type": "sheet",
+      "title": "A2.2 Welches fängt anders an?",
+      "short": "In jeder Reihe fängt ein Bild anders an. Das Kind streicht es durch und schreibt den Buchstaben der anderen.",
+      "long": "## Arbeitsauftrag für das Kind\nDrei Bilder fangen gleich an, eines nicht. Streich es durch. Schreib den Buchstaben der drei auf.\n\n## Für die Begleitperson\nIhr Kind spricht alle vier Wörter. Hilfe: Sprechen Sie nur die Anfänge: Mmm-, Mmm-, Sss-, Mmm-.",
+      "duration": "10 Min.",
+      "minutes": 10,
+      "players": "",
+      "pages": 2,
+      "files": {
+        "A": "pdf/D2/A2_2_welches_faengt_anders_an.pdf"
+      },
+      "solutionImages": [
+        "loesung/D2/A2_2_1.webp",
+        "loesung/D2/A2_2_2.webp"
+      ],
+      "preview": "vorschau/D2/A2_2_welches_faengt_anders_an.webp",
+      "version": 2,
+      "info": "In jeder Reihe fängt ein Bild anders an. Das Kind streicht es durch und schreibt den Buchstaben der anderen.",
+      "file": "pdf/D2/A2_2_welches_faengt_anders_an.pdf",
+      "diagnoses": [
+        "D2"
+      ]
+    },
+    {
+      "key": "A2.3",
+      "diagnosis": "D2",
+      "topic": "T002",
+      "order": 3,
+      "type": "sheet",
+      "title": "A2.3 Anfangsbuchstaben schreiben",
+      "short": "Zu jedem Bild den Anfangsbuchstaben groß und klein schreiben, erst mit Auswahl, dann ohne.",
+      "long": "## Arbeitsauftrag für das Kind\nSprich das Wort. Welchen Laut hörst du zuerst? Schreib den Buchstaben groß und klein.\n\n## Für die Begleitperson\nWenn Ihr Kind nicht weiterweiß: Wort langsam sprechen, Anfang dehnen, dann die Auswahl gemeinsam anhören.",
+      "duration": "10 Min.",
+      "minutes": 10,
+      "players": "",
+      "pages": 2,
+      "files": {
+        "A": "pdf/D2/A2_3_anfangsbuchstaben_schreiben.pdf"
+      },
+      "solutionImages": [
+        "loesung/D2/A2_3_1.webp",
+        "loesung/D2/A2_3_2.webp"
+      ],
+      "preview": "vorschau/D2/A2_3_anfangsbuchstaben_schreiben.webp",
+      "version": 2,
+      "info": "Zu jedem Bild den Anfangsbuchstaben groß und klein schreiben, erst mit Auswahl, dann ohne.",
+      "file": "pdf/D2/A2_3_anfangsbuchstaben_schreiben.pdf",
+      "diagnoses": [
+        "D2"
+      ]
+    },
+    {
+      "key": "A2.4",
+      "diagnosis": "D2",
+      "topic": "T002",
+      "order": 4,
+      "type": "sheet",
+      "title": "A2.4 Anlautjagd",
+      "short": "„Ich sehe was, was du nicht siehst, und es fängt mit mmm an.“ Ein Suchspiel im Alltag mit Fundliste.",
+      "long": "## Ablauf\n1. Suchen Sie gemeinsam einen Laut aus und sprechen Sie ihn lang: „mmm“. Zeigen Sie dazu die Buchstabenkarte (z. B. „M m“ aus den Karten von A2.5 Memory, oder einfach aufschreiben).\n2. Sagen Sie: „Ich sehe was, was du nicht siehst, und es fängt mit mmm an.“\n3. Ihr Kind sucht im Raum und nennt Dinge. Passt das Ding, sprechen Sie es zusammen mit langem Anfang: „Mmmantel“.\n4. Dann tauschen Sie die Rollen.\n5. Zum Schluss malt Ihr Kind ein gefundenes Ding in die Fundliste.\n\n## Reihenfolge\nBeginnen Sie mit langen Lauten (m, n, l, f, s, sch), später kurze (h, t, k, b).\n\n## Beispielrunde\nSie: „Ich sehe was, und es fängt mit fff an.“ – Kind: „Fenster!“ – Sie: „Fffenster, genau. Fff ist das F.“ – Kind: „Ich sehe was mit sss …“\n\n## Hinweis\nGilt nur, wenn das Wort wirklich mit dem Laut anfängt. ‚Stuhl‘ fängt mit sch an, auch wenn man St schreibt – solche Wörter einfach überspringen.",
+      "duration": "5 Min., an mehreren Tagen",
+      "minutes": 5,
+      "players": "",
+      "pages": 1,
+      "files": {
+        "A": "pdf/D2/A2_4_anlautjagd.pdf"
+      },
+      "solutionImages": [],
+      "preview": "vorschau/D2/A2_4_anlautjagd.webp",
+      "version": 2,
+      "info": "„Ich sehe was, was du nicht siehst, und es fängt mit mmm an.“ Ein Suchspiel im Alltag mit Fundliste.",
+      "file": "pdf/D2/A2_4_anlautjagd.pdf",
+      "diagnoses": [
+        "D2"
+      ]
+    },
+    {
+      "key": "A2.5",
+      "diagnosis": "D2",
+      "topic": "T002",
+      "order": 5,
+      "type": "game",
+      "title": "A2.5 Anlaut-Memory",
+      "short": "Bildkarte und Buchstabenkarte finden, die zusammenpassen. Wer die meisten Paare hat, gewinnt.",
+      "long": "## Für die Begleitperson\nSprechen Sie beim Aufdecken immer vor – das ist die eigentliche Übung. Sagt das Kind einen Buchstabennamen (‚em‘), wiederholen Sie freundlich den Laut (‚mmm‘).\n\n## Vorbereitung\nKartenbögen ausdrucken und an den gestrichelten Linien ausschneiden. Seite 2 und 3: lange Laute, Seite 4 und 5: kurze Laute, Seite 6 und 7: ähnliche Laute. Erst mit den Karten von Seite 2 und 3 spielen, dann 4 und 5, zuletzt 4 bis 7 gemischt (höchstens 24 Karten). Karten in einem Umschlag aufbewahren.\n\n## Ablauf\nAlle Karten verdeckt. Reihum zwei Karten aufdecken. Bei jeder Bildkarte das Wort laut sagen und den Anfang lang ziehen, bei jeder Buchstabenkarte den Laut sprechen. Paar = Bildkarte + Buchstabe ihres Anfangslauts (jede passende Buchstabenkarte zählt). Paar behalten und nochmal; sonst umdrehen. Wer die meisten Paare hat, gewinnt.\n\n## Beispielrunde\nKind deckt die Maus auf: „Mmmaus – mmm.“ Dann eine Buchstabenkarte „S s“: „sss. Passt nicht.“ Beide Karten umdrehen. Sie decken Melone und „M m“ auf: „Mmmelone – mmm, und das ist M. Ein Paar!“",
+      "duration": "10–15 Min.",
+      "minutes": 10,
+      "players": "2",
+      "pages": 7,
+      "files": {
+        "A": "pdf/D2/A2_5_anlaut_memory.pdf"
+      },
+      "solutionImages": [],
+      "preview": "vorschau/D2/A2_5_anlaut_memory.webp",
+      "version": 2,
+      "info": "Bildkarte und Buchstabenkarte finden, die zusammenpassen. Wer die meisten Paare hat, gewinnt.",
+      "file": "pdf/D2/A2_5_anlaut_memory.pdf",
+      "diagnoses": [
+        "D2"
+      ]
+    },
+    {
+      "key": "A2.6",
+      "diagnosis": "D2",
+      "topic": "T002",
+      "order": 6,
+      "type": "game",
+      "title": "A2.6 Anlaut-Lotto",
+      "short": "Buchstabenkarte ziehen, Laut sprechen, passendes Bild auf der eigenen Tafel abdecken. Dazu das schnelle Spiel „Klatsch den Anlaut“.",
+      "long": "## Für die Begleitperson\nWechseln Sie sich mit dem Ziehen ab – auch das Kind soll den Laut vorsprechen.\n\n## Vorbereitung\nTafeln (Seite 2 und 3) an der Mittellinie trennen, Buchstabenkarten (Seite 4 und 5) ausschneiden. Erst Tafel 1 und 2 mit den Buchstabenkarten von Seite 4 (lange Laute), später Tafel 3 und 4 mit Seite 5 (kurze Laute).\n\n## Ablauf\nBuchstabenkarten gemischt als Stapel. Reihum eine Karte ziehen, zeigen und den Laut lang sprechen. Jeder, der ein Bild mit diesem Anfangslaut auf seiner Tafel hat, sagt das Wort und deckt ein Bild ab. Wer zuerst alle 6 Bilder abgedeckt hat, ruft „Lotto!“.\n\n## Beispielrunde\nSie ziehen „L l“ und sagen „lll“. Das Kind hat die Lupe: „Lllupe – passt!“ und deckt sie ab. Sie haben die Leiter und decken sie auch ab. Dann zieht das Kind.\n\n## Variante „Klatsch den Anlaut“ (auch mit ähnlichen Lauten)\n6–8 Buchstabenkarten offen auf den Tisch. Die Begleitperson sagt ein Wort aus der Wortliste unten. Wer zuerst die Hand (oder Fliegenklatsche) auf den richtigen Anfangsbuchstaben legt, bekommt einen Punkt. Rollen tauschen.",
+      "duration": "10–15 Min.",
+      "minutes": 10,
+      "players": "2",
+      "pages": 5,
+      "files": {
+        "A": "pdf/D2/A2_6_anlaut_lotto.pdf"
+      },
+      "solutionImages": [],
+      "preview": "vorschau/D2/A2_6_anlaut_lotto.webp",
+      "version": 2,
+      "info": "Buchstabenkarte ziehen, Laut sprechen, passendes Bild auf der eigenen Tafel abdecken. Dazu das schnelle Spiel „Klatsch den Anlaut“.",
+      "file": "pdf/D2/A2_6_anlaut_lotto.pdf",
+      "diagnoses": [
+        "D2"
+      ]
+    }
+  ]
+}
